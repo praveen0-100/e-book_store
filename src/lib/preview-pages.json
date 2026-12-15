@@ -164,5 +164,32 @@
    25,
    44
   ]
+ },
+ "stories-between-two-worlds": {
+  "total": 85,
+  "pages": [
+   2,
+   5,
+   30,
+   56
+  ]
+ },
+ "the-modern-communication-playbook": {
+  "total": 70,
+  "pages": [
+   2,
+   5,
+   30,
+   52
+  ]
+ },
+ "scam-proof": {
+  "total": 47,
+  "pages": [
+   3,
+   9,
+   12,
+   36
+  ]
  }
 }
